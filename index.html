@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>GaBella Café e Sabor | Donuts em Jaraguá do Sul</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;600;800&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--cacau:#2b160f;--rosa:#e8457a;--rosaclaro:#ff9db9;--creme:#fff4e4;--vinho:#a8123f;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Rethink Sans',sans-serif;background:var(--creme);color:var(--cacau);line-height:1.5;padding-bottom:0;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Young Serif',serif;font-weight:400;line-height:1.08}
+.w{padding:72px var(--m)}
+.esc{background:var(--cacau);color:var(--creme)}
+.rot{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--vinho);margin-bottom:14px}
+.esc .rot{color:var(--rosaclaro)}
+h2{font-size:clamp(34px,8vw,56px);margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:6px;background:var(--rosa);color:#fff;font-weight:800;text-decoration:none;font-size:17px}
+.btn.c{background:var(--creme);color:var(--cacau)}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:16px var(--m);background:var(--cacau);color:var(--creme);font-family:'Young Serif',serif;font-size:20px}
+.bar span{font-family:'Rethink Sans';font-size:13px;color:var(--rosaclaro);letter-spacing:.1em;text-transform:uppercase;font-weight:800}
+.topo{background:var(--cacau);color:var(--creme)}
+.topo .foto{aspect-ratio:1/1;max-height:560px;overflow:hidden}.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:36px var(--m) 56px}
+.topo h1{font-size:clamp(42px,12vw,84px);margin-bottom:18px}.topo h1 em{color:var(--rosaclaro)}
+.topo p{max-width:30em;margin-bottom:26px;font-size:19px}
+.nota{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px;border-top:1px solid #ffffff33;padding-top:22px}
+.nota b{font-family:'Young Serif';font-size:40px;color:var(--rosaclaro);display:block;line-height:1}.nota small{font-size:14px}
+.grade{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.card{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 2px 0 #2b160f14}
+.card .pic{aspect-ratio:4/5}.card .pic img{width:100%;height:100%;object-fit:cover}
+.ct{padding:20px 20px 24px;min-width:0}.ct h3{font-size:26px;margin-bottom:8px}.ct p{margin-bottom:18px}
+.peca{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid var(--cacau);border-radius:6px;font-weight:800;color:var(--cacau);text-decoration:none}
+.oc{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.oc div{border:1px solid #ffffff40;padding:26px 22px;border-radius:6px}.oc h3{font-size:26px;color:var(--rosaclaro);margin-bottom:8px}
+.frase{background:var(--rosa);color:#2b160f;padding:90px var(--m)}.frase p{font-family:'Young Serif';font-size:clamp(32px,8.4vw,60px);line-height:1.12;max-width:20em}
+.casa{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}.casa .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.casa ul{list-style:none;padding:0;margin-top:14px}.casa li{padding:12px 0;border-top:1px solid #2b160f26}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;border-radius:4px}.g0,.g5{grid-column:1/-1}.g0 img,.g5 img{aspect-ratio:16/10}
+.deps{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+.dep{background:#fff;padding:26px 22px;border-radius:6px;border-left:6px solid var(--rosa)}.dep blockquote{font-size:18px;margin-bottom:14px}.dep figcaption{font-size:14px;font-weight:800;color:var(--vinho)}
+form{background:#fff;color:var(--cacau);padding:26px 22px;border-radius:6px}fieldset{border:0;padding:0;margin-bottom:18px;display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+legend{font-family:'Young Serif';font-size:24px;margin-bottom:12px}
+fieldset label{border:2px solid #2b160f33;border-radius:6px;padding:10px 14px;display:flex;align-items:center;font-weight:600}
+fieldset label:has(input[type=checkbox]:checked){background:var(--rosa);border-color:var(--rosa);color:#fff}label:has(:focus-visible){outline:3px solid var(--cacau);outline-offset:2px}
+form>label{display:block;font-weight:600;margin-bottom:6px}
+input[type=text]{border:2px solid #2b160f33;border-radius:6px;padding:0 14px;font:inherit;color:var(--cacau)}
+[data-msg]{margin:16px 0;padding:14px;background:var(--creme);border-radius:6px;font-size:15px}
+form .btn{width:100%}
+details{border-top:1px solid #2b160f33}summary{font-weight:800;font-size:19px;padding:10px 0}details p{padding:0 0 18px;max-width:34em}
+.hor{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}.hor dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px}.hor dt{font-weight:800}.hor dd{margin:0}
+footer{background:var(--cacau);color:var(--creme);padding:36px var(--m) 130px;font-size:14px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform .3s}.fixo.on{transform:none}.fixo .btn{width:100%;box-shadow:0 6px 20px #0005}
+@media(min-width:900px){
+.w{padding:110px max(40px,calc((100vw - 1160px)/2))}
+.bar{padding:18px max(40px,calc((100vw - 1160px)/2))}
+.topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px}.topo .foto{order:2;aspect-ratio:auto;max-height:none;height:100%}.topo .tx{order:1;padding:80px max(40px,calc((100vw - 1160px)/2)) 80px max(40px,calc((100vw - 1160px)/2));align-self:center}
+.grade{grid-template-columns:repeat(3,minmax(0,1fr))}.oc{grid-template-columns:repeat(3,minmax(0,1fr))}.casa{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.g0,.g5{grid-column:auto}.g0 img,.g5 img{aspect-ratio:1/1}
+.deps{grid-template-columns:repeat(3,minmax(0,1fr))}.hor{grid-template-columns:repeat(2,minmax(0,1fr))}.fixo{display:none}footer{padding-bottom:36px}}
+</style></head><body>
+<div class="bar">GaBella <span>Café e Sabor</span></div>
+<header class="topo"><div class="foto" data-entra="foto"><div class="pic" style="height:100%"><img src="img/topo.jpg" alt="Prato de donuts com morango, granulado colorido e chocolate"></div></div>
+<div class="tx"><div class="rot" data-abre="0" style="color:var(--rosaclaro)">Donuts em Jaraguá do Sul</div><h1 data-abre="1">Donut de verdade, <em>macio</em> e cheio de cobertura.</h1><p data-abre="2">Morango, granulado, chocolate e mais, feitos na GaBella, no Três Rios do Sul. Escolha pelo site e peça direto no WhatsApp.</p><div data-abre="3"><a data-btn class="btn" href="https://wa.me/5547996709065?text=Oi%2C%20GaBella%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir pelo WhatsApp</a></div>
+<div class="nota" data-abre="4"><div><b>4,8</b><small>nota no Google</small></div><div><b>93</b><small>avaliações</small></div></div></div></header>
+<section class="w"><div class="rot">A vitrine</div><h2>Escolha o seu e peça em um toque.</h2><p style="margin-bottom:36px;max-width:32em">Cada item abre uma conversa no WhatsApp com o pedido pronto. Os valores a GaBella passa na conversa.</p><div class="grade"><article class="card" data-entra="foto"><div class="pic"><img src="img/morango.jpg" alt="Donut com morango" loading="lazy"></div><div class="ct"><h3>Donut com morango</h3><p>Cobertura branca e morango fresco: para o café da tarde que merece capricho.</p><a data-btn class="peca" href="https://wa.me/5547996709065?text=Oi%2C%20GaBella%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20donut%20com%20morango.%20Quais%20os%20valores%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/barras2.jpg" alt="Donut de chocolate com barras" loading="lazy"></div><div class="ct"><h3>Donut de chocolate com barras</h3><p>Cobertura de chocolate com fios e barrinhas brancas, para quem ama chocolate.</p><a data-btn class="peca" href="https://wa.me/5547996709065?text=Oi%2C%20GaBella%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20donut%20de%20chocolate%20com%20barras.%20Quais%20os%20valores%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/coco.jpg" alt="Donut de cobertura crocante" loading="lazy"></div><div class="ct"><h3>Donut de cobertura crocante</h3><p>Cobertura crocante sobre massa macia, bom com um café ao lado.</p><a data-btn class="peca" href="https://wa.me/5547996709065?text=Oi%2C%20GaBella%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20donut%20de%20cobertura%20crocante.%20Quais%20os%20valores%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/cobertura.jpg" alt="Sobremesa com chocolate ralado" loading="lazy"></div><div class="ct"><h3>Sobremesa com chocolate ralado</h3><p>Cobertura branca e chocolate ralado: para fechar o almoço com doce.</p><a data-btn class="peca" href="https://wa.me/5547996709065?text=Oi%2C%20GaBella%21%20Vim%20pelo%20site%20e%20quero%20pedir%20a%20sobremesa%20com%20chocolate%20ralado.%20Quais%20os%20valores%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/torta.jpg" alt="Fatia com cobertura cremosa" loading="lazy"></div><div class="ct"><h3>Fatia com cobertura cremosa</h3><p>Uma fatia para dividir (ou não) na pausa da tarde.</p><a data-btn class="peca" href="https://wa.me/5547996709065?text=Oi%2C%20GaBella%21%20Vim%20pelo%20site%20e%20quero%20pedir%20a%20fatia%20com%20cobertura%20cremosa.%20Quais%20os%20valores%3F" target="_blank" rel="noopener">Pedir este</a></div></article></div></section>
+<section class="w esc"><div class="rot">Para quando</div><h2>Todo dia tem desculpa para um donut.</h2><div class="oc"><div><h3>Café da tarde</h3><p>Um donut e um café na pausa que você prometeu a si mesmo.</p></div><div><h3>Presente</h3><p>Chegar com uma caixa de donuts coloridos é chegar bem.</p></div><div><h3>Festa e encontro</h3><p>Pergunte no WhatsApp sobre encomendas para a sua mesa.</p></div></div></section>
+<section class="frase"><p data-palavras>Massa macia, cobertura generosa e um café quentinho para acompanhar. É isso que a GaBella serve.</p></section>
+<section class="w"><div class="casa"><div data-entra="foto"><div class="pic"><img src="img/vitrine4.jpg" alt="Bandejas de donuts no balcão" loading="lazy"></div></div><div><div class="rot">A casa</div><h2>Passa aqui, a vitrine está cheia.</h2><p>Na R. Reno Schwarz, 32, no Três Rios do Sul, os donuts ficam em bandejas na vitrine: dá para escolher olhando. Quem prefere pode pedir pelo WhatsApp e buscar.</p><ul><li>Café e donuts na mesma casa</li><li>Atendimento elogiado nas avaliações</li><li>Estacionamento no local, segundo clientes</li></ul></div></div></section>
+<section class="w"><div class="rot">Quem já provou</div><h2>Quem deu 5 estrelas.</h2><div class="deps"><figure class="dep" data-entra="sobe"><blockquote>Melhor donuts da cidade.. massa maravilhosa ..<br>Atendimento ótimo<br>Ambiente lindo e aconchegante</blockquote><figcaption>Jaziel A. · 5 estrelas, no Google</figcaption></figure><figure class="dep" data-entra="sobe"><blockquote>Paraíso dos Donuts e dos cafés!<br>Atendimento primoroso e simpático!</blockquote><figcaption>Silvio B. · 5 estrelas, no Google</figcaption></figure><figure class="dep" data-entra="sobe"><blockquote>O ambiente é muito lindo e aconchegante, o atendimento também é excelente.<br>Há muitas opções no cardápio, para todos os gostos hehe<br>Os donuts são saborosos, macios e não tem gosto de gordura/fritura<br>Um melhor do que o outro<br>Há estacionamento no local</blockquote><figcaption>Camila G. · 5 estrelas, no Google</figcaption></figure></div></section>
+<section class="w esc" id="pedido"><div class="rot">Monte o pedido</div><h2>O que vai hoje?</h2><form data-pedido="5547996709065" data-oi="Oi, GaBella! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>Marque o que você quer</legend>
+<label><input type="checkbox" value="donut de morango">Morango</label><label><input type="checkbox" value="donut de chocolate com barras">Chocolate</label><label><input type="checkbox" value="donut de cobertura crocante">Crocante</label><label><input type="checkbox" value="sobremesa">Sobremesa</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"><p data-msg aria-live="polite">Oi, GaBella! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia class="btn" href="https://wa.me/5547996709065" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="w"><div class="rot">Dúvidas</div><h2>Antes de pedir.</h2><details><summary>Como faço o pedido?</summary><p>Marque o que quer no formulário acima ou toque em "Pedir este" em um item. A conversa abre no WhatsApp com a mensagem pronta.</p></details><details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp: a GaBella passa os valores do dia.</p></details><details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details><details><summary>Qual o horário?</summary><p>De segunda a sexta, das 9h às 12h30 e das 13h30 às 19h. Sábado, das 9h às 17h. Domingo fechado.</p></details><details><summary>Dá para ir até a loja?</summary><p>Dá sim: R. Reno Schwarz, 32, Três Rios do Sul, Jaraguá do Sul - SC.</p></details></section>
+<section class="w esc"><div class="hor"><div><div class="rot">Horário e endereço</div><h2>Venha provar.</h2><p style="margin-bottom:24px">R. Reno Schwarz, 32<br>Três Rios do Sul, Jaraguá do Sul - SC<br>89254-245</p><a data-btn class="btn c" href="https://wa.me/5547996709065?text=Oi%2C%20GaBella%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+<dl><dt>Segunda a sexta</dt><dd>9h às 12h30 e 13h30 às 19h</dd><dt>Sábado</dt><dd>9h às 17h</dd><dt>Domingo</dt><dd>Fechado</dd></dl></div></section>
+<footer>GaBella Café e Sabor · Jaraguá do Sul - SC</footer>
+<div class="fixo"><a data-btn class="btn" href="https://wa.me/5547996709065?text=Oi%2C%20GaBella%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir pelo WhatsApp</a></div>
+<script>(function(){var f=document.querySelector('.fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script></body></html>
